@@ -1,0 +1,17 @@
+{
+	"id": "c3d5f9a2-1e2d-4b4a-9e1d-8a3e752b7e6e",
+	"name": "Unictive Test Environment",
+	"values": [
+		{
+			"key": "base_url",
+			"value": "http://127.0.0.1:8000",
+			"enabled": true
+		},
+		{
+			"key": "token",
+			"value": "",
+			"enabled": true
+		}
+	],
+	"_postman_variable_scope": "environment"
+}
